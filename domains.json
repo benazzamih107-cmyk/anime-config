@@ -1,6 +1,6 @@
 {
   "SITE": "https://witanime.site",
-  "SITE2": "https://w1.anime4up.rest",
+  "SITE2": "https://animee4up.com",
   "SITE3": "https://ristoanime.cc",
   "RS_HOME": "https://ristoanime.cc/",
   "SITE4": "https://anime3rb.com",
@@ -34,8 +34,9 @@
   "MIRRORS": {
     "SITE": [],
     "SITE2": [
+      "https://4h.gq2moel.shop",
       "https://4k.hvmf3fu.shop",
-      "https://4h.gq2moel.shop"
+      "https://w1.anime4up.rest"
     ],
     "SITE3": [
       "https://ristoanime.com",
